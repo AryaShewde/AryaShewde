@@ -2,7 +2,7 @@
 
 An independent and self-motivated hardworking individual dedicated towards goals.
 
-- 💬 Ask me about Full-Stack & Frontend Developer | React, Next.js, MERN
+- 💬 Ask me about Full-Stack & Frontend Development | React, Next.js, MERN
 
 
 ## 🌐 Socials:
