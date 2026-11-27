@@ -1,8 +1,13 @@
 # Hi, I'm Arya Shewde 👋
 
-An independent and self-motivated hardworking individual dedicated towards goals.
+I'm a passionate Full-Stack Developer who enjoys building modern, responsive, and user-friendly web applications. I love turning ideas into functional digital experiences, exploring new technologies, and continuously improving my development skills.
 
-- 💬 Ask me about Full-Stack & Frontend Development | React, Next.js, MERN
+- 💻 Focused on Full-Stack & Frontend Development
+- ⚛️ Working with React.js, Next.js, Node.js, Express.js & MongoDB
+- 🚀 Interested in building scalable web applications and solving real-world problems
+- 📚 Always learning, experimenting, and exploring new technologies
+
+
 
 
 ## 🌐 Socials:
